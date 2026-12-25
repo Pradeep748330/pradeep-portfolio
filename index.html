@@ -28,13 +28,6 @@
       box-shadow: 0 12px 30px rgba(0,0,0,0.10);
     }
 
-    .project-image {
-      width: 100%;
-      height: 220px;
-      object-fit: cover;
-      display: block;
-    }
-
     .project-content {
       padding: 25px;
     }
@@ -76,17 +69,12 @@
     .project-buttons a {
       text-decoration: none;
     }
-
-    .project-note {
-      margin-top: 18px;
-      font-size: 13px;
-      opacity: 0.75;
-    }
   </style>
 </head>
 
 <body>
 
+  <!-- HEADER -->
   <header class="site-header">
     <a class="brand" href="#home">Pradeep<span>.</span></a>
 
@@ -248,4 +236,106 @@
           <p>PHP · MySQL</p>
         </div>
 
-      </div
+      </div>
+
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section class="section" id="projects">
+
+      <div class="section-heading">
+        <p class="eyebrow">MY WORK</p>
+        <h2>My <span>Projects</span></h2>
+      </div>
+
+      <div class="project-grid">
+
+        <div class="project-card">
+
+          <div class="project-content">
+
+            <span class="project-status">Live Website</span>
+
+            <h3>AgriCollect</h3>
+
+            <p>
+              AgriCollect is a Farmer and Buyer Platform
+              developed to connect farmers and customers.
+              Farmers can add agricultural products and
+              buyers can view and purchase products.
+            </p>
+
+            <p class="project-tech">
+              PHP · MySQL · HTML · CSS · JavaScript
+            </p>
+
+            <div class="project-buttons">
+
+              <a href="https://agricollect-raju.freedev.app/Agricollect/"
+                 class="button primary"
+                 target="_blank"
+                 rel="noopener">
+                Visit Live Website ↗
+              </a>
+
+              <a href="https://github.com/Pradeep748330/AgriCollect"
+                 class="button secondary"
+                 target="_blank"
+                 rel="noopener">
+                View Source Code
+              </a>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="section contact-section" id="contact">
+
+      <div class="section-heading">
+        <p class="eyebrow">GET IN TOUCH</p>
+        <h2>Contact <span>Me</span></h2>
+      </div>
+
+      <div class="contact-card">
+        <h3>Let's Connect</h3>
+
+        <p>
+          I am interested in learning new technologies,
+          developing projects and exploring opportunities.
+        </p>
+
+        <div class="contact-links">
+
+          <a href="mailto:pradeepyareshimi@gmail.com">
+            Email: pradeepyareshimi@gmail.com
+          </a>
+
+          <a href="https://github.com/Pradeep748330"
+             target="_blank" rel="noopener">
+            GitHub Profile ↗
+          </a>
+
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <a class="brand" href="#home">Pradeep<span>.</span></a>
+    <p>© <span id="year"></span> Pradeep P Y. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
