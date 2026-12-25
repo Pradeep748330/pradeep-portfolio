@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -5,90 +6,287 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Biodata | Pradeep P Y</title>
   <link rel="stylesheet" href="style.css">
+
+  <style>
+    .profile-page {
+      max-width: 950px;
+      margin: 0 auto;
+    }
+
+    .profile-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+
+    .profile-banner {
+      background: linear-gradient(135deg, #172b4d, #304f83);
+      color: white;
+      padding: 35px;
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+
+    .profile-banner img {
+      width: 145px;
+      height: 165px;
+      object-fit: cover;
+      border: 4px solid white;
+      border-radius: 16px;
+      background: #edf1fb;
+    }
+
+    .profile-banner h1 {
+      font: 800 2.2rem Manrope, sans-serif;
+      margin: 5px 0;
+    }
+
+    .profile-banner p {
+      color: #d5e2f5;
+      margin: 5px 0;
+    }
+
+    .profile-label {
+      font-size: .75rem;
+      letter-spacing: 2px;
+      color: #9ee8df;
+      font-weight: 700;
+    }
+
+    .profile-content {
+      padding: 32px;
+    }
+
+    .profile-content h2 {
+      font: 700 1.25rem Manrope, sans-serif;
+      margin: 0 0 20px;
+    }
+
+    .profile-info-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .profile-info {
+      padding: 17px;
+      border: 1px solid var(--line);
+      background: var(--surface2);
+      border-radius: 13px;
+      min-width: 0;
+    }
+
+    .profile-info span {
+      display: block;
+      font-size: .78rem;
+      color: var(--muted);
+      margin-bottom: 5px;
+    }
+
+    .profile-info strong {
+      font-size: .95rem;
+      overflow-wrap: anywhere;
+    }
+
+    .profile-info.full {
+      grid-column: 1 / -1;
+    }
+
+    .profile-about {
+      margin-top: 28px;
+      padding: 24px;
+      border-radius: 16px;
+      background: var(--surface2);
+      border: 1px solid var(--line);
+    }
+
+    .profile-about h2 {
+      margin-bottom: 10px;
+    }
+
+    .profile-about p {
+      color: var(--muted);
+      margin: 0;
+    }
+
+    .profile-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 25px;
+    }
+
+    @media(max-width:600px) {
+      .profile-banner {
+        flex-direction: column;
+        text-align: center;
+        padding: 28px 18px;
+      }
+
+      .profile-banner img {
+        width: 135px;
+        height: 155px;
+      }
+
+      .profile-banner h1 {
+        font-size: 1.8rem;
+      }
+
+      .profile-content {
+        padding: 20px;
+      }
+
+      .profile-info-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .profile-info.full {
+        grid-column: 1;
+      }
+
+      .profile-actions {
+        flex-direction: column;
+      }
+
+      .profile-actions .button {
+        width: 100%;
+      }
+    }
+
+    @media print {
+      .profile-banner {
+        background: #172b4d !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      .profile-actions,
+      .privacy-note,
+      .site-header,
+      footer {
+        display: none !important;
+      }
+
+      .profile-card {
+        box-shadow: none;
+      }
+    }
+  </style>
 </head>
+
 <body>
+
   <header class="site-header">
     <a class="brand" href="index.html">Pradeep<span>.</span></a>
+
     <nav class="page-nav">
       <a href="index.html">Home</a>
       <a href="resume.html">View Resume</a>
     </nav>
+
     <button class="theme-toggle" id="themeToggle"
       aria-label="Toggle light and dark theme">☼</button>
   </header>
 
-  <main class="section inner-page">
-    <div class="section-heading">
-      <p class="eyebrow">PERSONAL PROFILE</p>
-      <h1>Biodata <span>of Pradeep P Y</span></h1>
-    </div>
+  <main class="section inner-page profile-page">
 
-    <div class="biodata-layout">
-      <div class="biodata-photo">
+    <div class="profile-card">
+
+      <div class="profile-banner">
         <img src="profile.jpg" alt="Pradeep P Y">
-      </div>
 
-      <div class="personal-card biodata-details">
-        <h2>Personal Details</h2>
-
-        <div class="detail">
-          <span>Full name</span>
-          <strong>Pradeep P Y</strong>
-        </div>
-
-        <div class="detail">
-          <span>Gender</span>
-          <strong>Male</strong>
-        </div>
-
-        <div class="detail">
-          <span>Address</span>
-          <strong>Challal, Savanur Taluk, Haveri District, Karnataka</strong>
-        </div>
-
-        <div class="detail">
-          <span>Date of birth</span>
-          <strong>19/11/2003</strong>
-        </div>
-
-        <div class="detail">
-          <span>Email</span>
-          <strong>pradeepyareshimi@gmail.com</strong>
-        </div>
-
-        <div class="detail">
-          <span>Phone</span>
-          <strong>7483387586</strong>
-        </div>
-
-        <div class="detail">
-          <span>Languages known</span>
-          <strong>Kannada, English</strong>
+        <div>
+          <div class="profile-label">PERSONAL PROFILE</div>
+          <h1>Pradeep P Y</h1>
+          <p>Personal Biodata</p>
+          <p>Haveri District, Karnataka</p>
         </div>
       </div>
+
+      <div class="profile-content">
+
+        <h2>Personal Information</h2>
+
+        <div class="profile-info-grid">
+
+          <div class="profile-info">
+            <span>Full Name</span>
+            <strong>Pradeep P Y</strong>
+          </div>
+
+          <div class="profile-info">
+            <span>Gender</span>
+            <strong>Male</strong>
+          </div>
+
+          <div class="profile-info">
+            <span>Nationality</span>
+            <strong>Indian</strong>
+          </div>
+
+          <div class="profile-info">
+            <span>Date of Birth</span>
+            <strong>19/11/2003</strong>
+          </div>
+
+          <div class="profile-info">
+            <span>Languages Known</span>
+            <strong>Kannada, English</strong>
+          </div>
+
+          <div class="profile-info full">
+            <span>Address</span>
+            <strong>Challal, Savanur Taluk, Haveri District, Karnataka</strong>
+          </div>
+
+          <div class="profile-info full">
+            <span>Email Address</span>
+            <strong>pradeepyareshimi@gmail.com</strong>
+          </div>
+
+          <div class="profile-info full">
+            <span>Phone Number</span>
+            <strong>7483387586</strong>
+          </div>
+
+        </div>
+
+        <div class="profile-about">
+          <h2>About Me</h2>
+          <p>
+            I am an enthusiastic learner interested in technology,
+            creative ideas and software development. I enjoy exploring
+            new tools and building practical projects. I aim to keep
+            improving my skills and contribute to meaningful work.
+          </p>
+        </div>
+
+        <p class="privacy-note">
+          Personal information is displayed publicly. Share only details
+          you are comfortable making public.
+        </p>
+
+        <div class="profile-actions">
+          <a class="button secondary" href="index.html">
+            ← Back to Home
+          </a>
+
+          <a class="button secondary" href="resume.html">
+            View Resume →
+          </a>
+
+          <button class="button primary" type="button"
+            onclick="downloadPagePDF()">
+            Download Biodata PDF ↓
+          </button>
+        </div>
+
+      </div>
     </div>
 
-    <div class="about-card biodata-about">
-      <h2>About Me</h2>
-      <p>
-        I am an enthusiastic learner interested in technology,
-        creative ideas and software development. I enjoy exploring
-        new tools and building practical projects. I aim to keep
-        improving my skills and contribute to meaningful work.
-      </p>
-    </div>
-
-    <p class="privacy-note">
-      Personal information is displayed publicly. Share only details
-      you are comfortable making public.
-    </p>
-
-    <div class="page-actions">
-      <a class="button secondary" href="index.html">← Back to Home</a>
-      <a class="button secondary" href="resume.html">View Resume →</a>
-      <button class="button primary" type="button"
-        onclick="downloadPagePDF()">Download Biodata PDF ↓</button>
-    </div>
   </main>
 
   <footer>
@@ -98,6 +296,6 @@
   </footer>
 
   <script src="script.js"></script>
+
 </body>
 </html>
-```
