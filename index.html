@@ -6,11 +6,93 @@
   <meta name="description" content="Pradeep P Y - Personal portfolio">
   <title>Pradeep P Y | Portfolio</title>
   <link rel="stylesheet" href="style.css">
+
+  <style>
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+      margin-top: 35px;
+    }
+
+    .project-card {
+      background: var(--card-bg, #ffffff);
+      border: 1px solid var(--border-color, #dddddd);
+      border-radius: 18px;
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-7px);
+      box-shadow: 0 12px 30px rgba(0,0,0,0.10);
+    }
+
+    .project-image {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .project-content {
+      padding: 25px;
+    }
+
+    .project-status {
+      display: inline-block;
+      padding: 7px 13px;
+      border-radius: 20px;
+      background: #e4f8e9;
+      color: #18783a;
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 15px;
+    }
+
+    .project-content h3 {
+      font-size: 25px;
+      margin-bottom: 10px;
+    }
+
+    .project-content p {
+      line-height: 1.7;
+      margin-bottom: 15px;
+    }
+
+    .project-tech {
+      font-size: 14px;
+      font-weight: 600;
+      margin: 15px 0 22px;
+      line-height: 1.8;
+    }
+
+    .project-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .project-buttons a {
+      text-decoration: none;
+    }
+
+    .project-note {
+      margin-top: 18px;
+      font-size: 13px;
+      opacity: 0.75;
+    }
+  </style>
 </head>
+
 <body>
+
   <header class="site-header">
     <a class="brand" href="#home">Pradeep<span>.</span></a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+
+    <button class="menu-toggle" id="menuToggle"
+      aria-label="Toggle navigation">☰</button>
+
     <nav id="nav">
       <a href="biodata.html">View Biodata</a>
       <a href="resume.html">View Resume</a>
@@ -18,29 +100,45 @@
       <a href="#projects">Projects</a>
       <a href="#contact" class="nav-contact">Contact</a>
     </nav>
-    <button class="theme-toggle" id="themeToggle" aria-label="Toggle light and dark theme">☼</button>
+
+    <button class="theme-toggle" id="themeToggle"
+      aria-label="Toggle light and dark theme">☼</button>
   </header>
 
   <main>
+
+    <!-- HOME SECTION -->
     <section class="hero section" id="home">
+
       <div class="hero-copy">
         <p class="eyebrow">HELLO, I'M</p>
+
         <h1>Pradeep <span>P Y</span></h1>
+
         <h2>Computer Science Student</h2>
+
         <p class="intro">
           I enjoy learning technology, building useful projects
           and turning creative ideas into practical solutions.
         </p>
 
         <div class="hero-actions">
-          <a class="button primary" href="resume.html">View Resume <span>↗</span></a>
-          <a class="button secondary" href="biodata.html">View Biodata</a>
+          <a class="button primary" href="resume.html">
+            View Resume <span>↗</span>
+          </a>
+
+          <a class="button secondary" href="biodata.html">
+            View Biodata
+          </a>
         </div>
 
         <div class="social-links">
-          <a id="githubHero" href="https://github.com/Pradeep748330"
+          <a href="https://github.com/Pradeep748330"
              target="_blank" rel="noopener">GitHub ↗</a>
-          <a href="mailto:pradeepyareshimi@gmail.com">Email ↗</a>
+
+          <a href="mailto:pradeepyareshimi@gmail.com">
+            Email ↗
+          </a>
         </div>
       </div>
 
@@ -48,27 +146,34 @@
         <div class="photo-frame">
           <img src="profile.jpg" alt="Pradeep P Y">
         </div>
+
         <div class="floating-note">
           <span class="status-dot"></span>
           Open to learning &amp; opportunities
         </div>
+
         <div class="orbit orbit-one"></div>
         <div class="orbit orbit-two"></div>
       </div>
+
     </section>
 
+    <!-- ABOUT SECTION -->
     <section class="section about-section" id="about">
+
       <div class="section-heading">
         <p class="eyebrow">GET TO KNOW ME</p>
         <h2>About <span>Me</span></h2>
       </div>
 
       <div class="about-grid">
+
         <div class="about-card">
           <p class="large-copy">
             I'm Pradeep, an enthusiastic learner who is interested
             in software development and creative problem-solving.
           </p>
+
           <p>
             I value continuous learning, teamwork and building
             technology that can make everyday tasks easier.
@@ -79,57 +184,68 @@
 
         <div class="personal-card">
           <h3>Personal details</h3>
+
           <div class="detail">
             <span>Full name</span>
             <strong>Pradeep P Y</strong>
           </div>
+
           <div class="detail">
             <span>Location</span>
             <strong>Haveri District, Karnataka</strong>
           </div>
+
           <div class="detail">
             <span>Interests</span>
             <strong>Technology, creativity, projects</strong>
           </div>
+
           <div class="detail">
             <span>Strengths</span>
             <strong>Determination, creativity, family support</strong>
           </div>
+
           <div class="detail">
             <span>Languages</span>
             <strong>Kannada · English</strong>
           </div>
         </div>
+
       </div>
 
       <p class="privacy-note">
         Personal contact details are intentionally not published here.
         Add only information you are comfortable sharing publicly.
       </p>
+
     </section>
 
+    <!-- SKILLS SECTION -->
     <section class="section" id="skills">
+
       <div class="section-heading">
         <p class="eyebrow">WHAT I'M LEARNING</p>
         <h2>My <span>Skills</span></h2>
       </div>
 
-      <p class="section-lead">
-        Update this list to match the technologies you have studied
-        and can confidently discuss.
-      </p>
-
       <div class="skill-grid">
+
         <div class="skill-card">
           <span>01</span>
           <h3>Programming</h3>
           <p>C · Java</p>
         </div>
+
         <div class="skill-card">
           <span>02</span>
-          <h3>Web development</h3>
+          <h3>Web Development</h3>
           <p>HTML · CSS · JavaScript</p>
         </div>
+
         <div class="skill-card">
           <span>03</span>
-          <h
+          <h3>Database</h3>
+          <p>PHP · MySQL</p>
+        </div>
+
+      </div
